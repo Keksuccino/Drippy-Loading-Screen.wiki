@@ -10,7 +10,7 @@ Drippy Loading Screen is a Minecraft mod to customize the look and feel of Minec
 ### The mod is crashing my game! What's wrong?
 I'm sorry to hear that! I always try to make my mods as stable as possible, but if you encounter an error or crash, please [open a bug report ticket](https://github.com/Keksuccino/Drippy-Loading-Screen/issues) with detailed informations about what happened and I will give my best to help you and fix the bug!
 
-- **If using other mods:**<br>
+**If using other mods:**<br>
 One of your other mods could be incompatible with Drippy, so please don't forget to check out the [list of incompatible mods](./Incompatible-Mods-List) too!
 
 ### What's a good place to ask for help about Drippy Loading Screen?
