@@ -6,7 +6,7 @@ Drippy's settings are filled with various options to customize the behaviour of 
 That's kind of an easy task. You can edit its settings directly in Minecraft by clicking on the little Drippy Loading Screen (DH) logo in the [Customization Helper](./Customization-Helper) menu bar or the [Layout Editor](./Layout-Editor) menu bar.<br>
 It's the first item in both menu bars.
 
-![FH_settings](https://user-images.githubusercontent.com/35544624/119243994-49907c80-bb6c-11eb-98e4-339f46e4a236.png)
+![DL_settings](https://user-images.githubusercontent.com/35544624/132385038-0ca0a4a4-15ff-4704-8c5e-8cf39962f79b.png)
 
 ## Where to find the Settings/Config File
 
