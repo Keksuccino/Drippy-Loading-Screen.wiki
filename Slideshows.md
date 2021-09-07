@@ -1,8 +1,8 @@
-## About
+## 0. About
 
 Drippy Loading Screen allows you to make your own slideshows and display them in the loading screen.
 
-## Getting started
+## 1. Getting started
 
 > **NOTE**: If you're on Windows, don't forget to turn on [file extensions](https://cdn.discordapp.com/attachments/795308330746511390/801561308012347482/unknown.png)!
 
@@ -17,7 +17,7 @@ For now, only create the **empty** properties file and move on to the next step.
 
 ![slide_2](https://user-images.githubusercontent.com/35544624/132391945-1bc8e73f-d98b-42e7-92ef-38188fe75e07.png)
 
-## Adding Images
+## 2. Adding Images
 Sure, the most important part of a slideshow is..well..the images of the slideshow, so it isn't just a cool looking folder.
 
 All images of your slideshow go to an extra folder **inside** the **home directory** of your slideshow.<br>
@@ -32,7 +32,7 @@ In my example, `01.jpg` would be displayed first and `02.jpg` after.
 
 ![slide_4](https://user-images.githubusercontent.com/35544624/132392899-e382d488-df71-49c4-b8cc-1981fad68021.png)
 
-## Filling the Properties File
+## 3. Filling the Properties File
 Yes, images are a very important part for your slideshow, but now comes the **really** most important part.
 
 At the beginning, you've created an empty `slideshow.properties` file in your slideshow home directory.<br>
@@ -78,7 +78,7 @@ The speed of the fade animation when switching to the next image.<br>
 This value is a speed multiplicator. For example, `1.0` is default speed, `2.0` doubles the speed and `0.5` will half it.<br>
 Negative values are not supported, use decimal values to slow the speed.
 
-## Using the Slideshow
+## 4. Using the Slideshow
 All important steps are now done and your slideshow is finished! It should now contain a `slideshow.properties` file with informations inside and an `images` folder with all your slideshow images.
 
 To load your new or edited slideshow into FancyHud, just press the [Reload](./customization-helper#1-the-reload-button) button to reload your slideshows.
