@@ -71,7 +71,7 @@ You will not really recognize this until you need it.
 
 By right-clicking an element stack and clicking on the **Choose Layer** button, you will be able to choose between every element at the position of your mouse.
 
-![layers](https://user-images.githubusercontent.com/35544624/119243395-9d986280-bb66-11eb-9e08-8c795ce28f4f.png)
+![layers](https://user-images.githubusercontent.com/35544624/132390727-766a3cac-ae20-4502-8a5a-7d74aee07ab8.png)
 
 ## 5. Shortcuts
 The Layout Editor has some very useful and well known shortcuts to quickly navigate through it.
