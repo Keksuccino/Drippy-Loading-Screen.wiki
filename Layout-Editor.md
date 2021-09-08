@@ -61,7 +61,7 @@ You can change the orientation of an element by right-clicking it and clicking o
 Your element will then be moved to the origin point of your choosen orientation, which shows you from where the element's position will be calculated.<br>
 It depends on its orientation how an element will act when resizing the window. You can easily **test this by resizing the editor window**.
 
-For a more detailed description about how orientations work and how to chose the correct orientation, you should take a look at the [Element Orientations](./Element-Orientations) page!
+For a more detailed description about how orientations work and how to choose the correct orientation, you should take a look at the [Element Orientations](./Element-Orientations) page!
 
 ## 4. Handling Stacked Elements
 Sometimes, multiple elements will be on the same position, making it impossible to reach the one at the bottom.
