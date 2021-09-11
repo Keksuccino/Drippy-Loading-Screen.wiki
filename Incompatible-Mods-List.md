@@ -7,3 +7,4 @@ If you've found an incompatible mod that's not already in the list, please open 
 ### Incompatible Mods [Fabric]:
 
 - [Memory Usage Screen](https://www.curseforge.com/minecraft/mc-mods/memory-usage-screen)
+- [Dash Loader](https://www.curseforge.com/minecraft/mc-mods/dashloader)
