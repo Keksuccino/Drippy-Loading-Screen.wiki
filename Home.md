@@ -8,4 +8,4 @@ First things first, thank you for trying out Drippy Loading Screen!
 
 ## Stay Connected
 
-The best way to get help from the community is by joining the [Discord](http://discord.keksuccino.de)!
+The best way to get help from the community is to join the [Discord](http://discord.keksuccino.de)!
