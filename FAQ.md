@@ -14,7 +14,7 @@ I'm sorry to hear that! I always try to make my mods as stable as possible, but 
 One of your other mods could be incompatible with Drippy, so please don't forget to check out the [list of incompatible mods](./Incompatible-Mods-List) too!
 
 ### What's a good place to ask for help about Drippy Loading Screen?
-I'm very active in [Discord](http://discord.keksuccino.de) and will give my best to help you with your problem!
+I'm very active in [Discord](http://discord.keksuccino.com) and will give my best to help you with your problem!
 
 ### How to get rid of the customization button in the main menu?
 You can hide them in the [mod settings](./Settings) or toggle them via Drippy's keybind (can be looked up in Minecraft's controls options).
