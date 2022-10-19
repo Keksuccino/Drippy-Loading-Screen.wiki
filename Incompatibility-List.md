@@ -7,8 +7,12 @@ If you've found an incompatible mod that's not already in the list, please open 
 ### Incompatible Mods [Forge]:
 
 - [Memory Usage Screen](https://www.curseforge.com/minecraft/mc-mods/memory-usage-screen)
+- [Sound Physics Remastered](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered) (Audio elements will not work with this mod installed)
+- [Sound Filters](https://www.curseforge.com/minecraft/mc-mods/sound-filters) (Audio elements will not work with this mod installed)
 
 ### Incompatible Mods [Fabric]:
 
 - [Memory Usage Screen](https://www.curseforge.com/minecraft/mc-mods/memory-usage-screen)
 - [Dash Loader](https://www.curseforge.com/minecraft/mc-mods/dashloader)
+- [Sound Physics Remastered](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered) (Audio elements will not work with this mod installed)
+- [Sound Filters](https://www.curseforge.com/minecraft/mc-mods/sound-filters) (Audio elements will not work with this mod installed)
