@@ -1,4 +1,4 @@
-# New Wiki: http://fm.keksuccino.de
+# New Wiki: http://fm.keksuccino.com
 
 Since Drippy Loading Screen is now basically FancyMenu, just use the FancyMenu wiki! :)
 
