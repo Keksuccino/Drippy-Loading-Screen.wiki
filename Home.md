@@ -1,11 +1,11 @@
-## Getting started
+# New Wiki: http://fm.keksuccino.de
 
-First things first, thank you for trying out Drippy Loading Screen!
+Since Drippy Loading Screen is now basically FancyMenu, just use the FancyMenu wiki! :)
 
-- The first thing you should take a look at is the [Customization Helper](./Customization-Helper). This is where you can create and manage your layouts.
-<br><br>
-- After reading into the basics, you may want to check out the [Layout Editor](./Layout-Editor). This is the editor you're using when creating layouts!
+# How To Access Drippy's Customization Screen
 
-## Stay Connected
+To access the customization screen, simply click on the button in the main menu that looks like the loading screen!
 
-The best way to get help from the community is to join the [Discord](http://discord.keksuccino.de)!
+**If you can't see the button, toggle on your FancyMenu customization overlay!**
+
+![Screenshot_4](https://user-images.githubusercontent.com/35544624/218231174-36fb1264-00e8-49b6-9a9d-cd4f85d44aff.png)
