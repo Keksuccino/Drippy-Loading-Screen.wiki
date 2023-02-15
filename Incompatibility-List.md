@@ -10,7 +10,7 @@ Since Drippy Loading Screen is now basically FancyMenu, you should definitely ch
 
 ### Incompatible Mods [Forge]:
 
-- [Memory Usage Screen](https://www.curseforge.com/minecraft/mc-mods/memory-usage-screen
+- [Memory Usage Screen](https://www.curseforge.com/minecraft/mc-mods/memory-usage-screen)
 
 ### Incompatible Mods [Fabric]:
 
