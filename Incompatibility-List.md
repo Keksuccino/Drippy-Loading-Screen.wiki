@@ -10,12 +10,9 @@ Since Drippy Loading Screen is now basically FancyMenu, you should definitely ch
 
 ### Incompatible Mods [Forge]:
 
-- [Memory Usage Screen](https://www.curseforge.com/minecraft/mc-mods/memory-usage-screen)
-- [Sound Physics Remastered](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered) (Audio elements will not work with this mod installed)
-- [Sound Filters](https://www.curseforge.com/minecraft/mc-mods/sound-filters) (Audio elements will not work with this mod installed)
+- [Memory Usage Screen](https://www.curseforge.com/minecraft/mc-mods/memory-usage-screen
 
 ### Incompatible Mods [Fabric]:
 
 - [Memory Usage Screen](https://www.curseforge.com/minecraft/mc-mods/memory-usage-screen)
 - [Dash Loader](https://www.curseforge.com/minecraft/mc-mods/dashloader)
-- [Sound Physics Remastered](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered) (Audio elements will not work with this mod installed)
