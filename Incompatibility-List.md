@@ -16,4 +16,4 @@ Since Drippy Loading Screen is now basically FancyMenu, you should definitely ch
 
 - [Memory Usage Screen](https://www.curseforge.com/minecraft/mc-mods/memory-usage-screen)
 - [Dash Loader](https://www.curseforge.com/minecraft/mc-mods/dashloader)
-- [DarkLoadingScreen](https://www.curseforge.com/minecraft/mc-mods/dark-loading-screen)
+- [Dark Loading Screen](https://www.curseforge.com/minecraft/mc-mods/dark-loading-screen)
