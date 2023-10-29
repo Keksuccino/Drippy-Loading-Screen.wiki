@@ -6,7 +6,7 @@ If you've found an incompatible mod that's not already in the list, please open 
 
 ### FancyMenu's Incompatibilities:
 
-Since Drippy Loading Screen is now basically FancyMenu, you should definitely check [FancyMenu's incompatibility list](http://fm.keksuccino.com/en/incompatibility-list) as well!
+Since Drippy Loading Screen is now basically FancyMenu, you should definitely check [FancyMenu's incompatibility list](https://fm.keksuccino.dev/en/incompatibility-list) as well!
 
 ### Incompatible Mods [Forge]:
 
