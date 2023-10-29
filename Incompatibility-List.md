@@ -10,10 +10,10 @@ Since Drippy Loading Screen is now basically FancyMenu, you should definitely ch
 
 ### Incompatible Mods [Forge]:
 
-- [Memory Usage Screen](https://www.curseforge.com/minecraft/mc-mods/memory-usage-screen)
+- [Memory Usage Screen](https://www.curseforge.com/minecraft/mc-mods/memory-usage-screen) (works if you disable its loading screen customizations)
 
 ### Incompatible Mods [Fabric]:
 
-- [Memory Usage Screen](https://www.curseforge.com/minecraft/mc-mods/memory-usage-screen)
+- [Memory Usage Screen](https://www.curseforge.com/minecraft/mc-mods/memory-usage-screen) (works if you disable its loading screen customizations)
 - [Dash Loader](https://www.curseforge.com/minecraft/mc-mods/dashloader)
 - [Dark Loading Screen](https://www.curseforge.com/minecraft/mc-mods/dark-loading-screen)
