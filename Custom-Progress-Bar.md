@@ -1,11 +1,11 @@
-# Custom Progess Bars
+# Custom Progress Bars
 
 Drippy allows you to add custom progress bar elements that can be customized.
 
 > [!IMPORTANT]  
 > The Vanilla progress bar element can't be customized, so you need to delete it and add a custom one.
 
-# Vanilla-Like Progess Bar
+# Vanilla-Like Progress Bar
 
 The easiest way to have a personalized progress bar is to add a **Vanilla-Like Game Loading Bar**.<br>
 This one looks like the Vanilla bar, but you can move it, resize it and change its color!
