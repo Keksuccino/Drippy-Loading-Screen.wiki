@@ -1,6 +1,6 @@
-# New Wiki: https://fm.keksuccino.dev
+# FancyMenu
 
-Since Drippy Loading Screen is now basically FancyMenu, just use the FancyMenu wiki! :)
+Since Drippy is just an addon for FancyMenu, most of the time it's the right thing to use [FancyMenu's docs](https://docs.fancymenu.net), that's why Drippy's docs are so empty.
 
 # How To Access Drippy's Customization Screen
 
